@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Honk&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Neuton:ital,wght@0,200;0,300;0,400;0,700;0,800;1,400&display=swap');
+*{
+    box-sizing: border-box;
+    top: 0;
+    margin: 0px;
+}
+body{
+    background-color:rgb(1177, 196  ,188);
+}
+header{ 
+    position: fixed;
+    top: 15;
+    border-radius: 30PX;
+    width: 97%;
+    background-color: #b85d5d;
+    height: 80px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+}
+header img{
+    width: 90px;}
+
+nav ul li { 
+    display: inline;
+    padding: 15px;
+}
+a{
+    color: rgb(146,163, 176);
+    text-decoration: none;
+}
+.DISCOGRAFIA-contenedor{
+    margin-top: 100px;
+}
+table td{
+    border-style: solid;
+    padding: 5px;
+
+}
+table{
+    border-collapse: collapse;
+    padding: 100px;
+    margin: 20px;
+     background-color: rgb(179, 102, 100);}
+
+.info-artist{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: auto;
+    align-items: center;
+}
+.info-artist h2{
+    text-align: center;
+}
+h1{text-align: center;
+margin: 20px;
+font-family: "Honk", system-ui;
+}
+.title-disco{
+    text-align: center;
+    padding: 40px;
+    font-size: 50px;
+    color: brown;
+    width: auto;
+}
+h2{
+     font-family: "Neuton", serif;
+}
